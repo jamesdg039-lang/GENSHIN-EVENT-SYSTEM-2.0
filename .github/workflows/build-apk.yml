@@ -29,13 +29,6 @@ jobs:
             libncursesw5-dev libtinfo6 cmake \
             libffi-dev libssl-dev
 
-      - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
-        with:
-          packages:
-            platform-tools, platforms;android-34, build-tools;34.0.0
-
-
       - name: Install Buildozer
         run: |
           python3 -m pip install --user buildozer cython==0.29.36
@@ -43,8 +36,6 @@ jobs:
       - name: Build APK
         run: |
           export PATH="$HOME/.local/bin:$PATH"
-          export ANDROIDSDK="$ANDROID_HOME"
-          export ANDROID_SDK_ROOT="$ANDROID_HOME"
           buildozer android debug
 
       - name: Upload APK artifact

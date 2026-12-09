@@ -50,8 +50,8 @@ from kivy.core.text import LabelBase
 # Replace these two values with your own Supabase project values.
 # Never put a service_role key in a mobile app.
 # ---------------------------------------------------------
-SUPABASE_URL = ""       # Example: https://YOUR_PROJECT.supabase.co
-SUPABASE_ANON_KEY = ""  # Supabase publishable/anon key only
+SUPABASE_URL = "https://supabase.co"       # Example: https://YOUR_PROJECT.supabase.co
+SUPABASE_ANON_KEY = "your-long-anon-key-here"  # Supabase publishable/anon key only
 OAUTH_REDIRECT_URL = "https://YOUR_PROJECT.supabase.co"  # Must be in Supabase Auth > URL Configuration > Redirect URLs
 
 # ---------------------------------------------------------
@@ -67,7 +67,7 @@ WHITE = "#F5F7FF"
 MUTED = "#C4D0F2"
 PIXEL_DARK = "#111827"
 APP_DIR = os.path.dirname(os.path.abspath(__file__))
-ASSET_DIR = os.path.join(APP_DIR, "assets")
+ASSET_DIR = os.path.join(APP_DIR, 'assets')
 BG_IMAGE = os.path.join(ASSET_DIR, "fantasy_background.jpg")
 LOGO_IMAGE = os.path.join(ASSET_DIR, "genshin_event_logo.png")
 BUTTON_NORMAL = os.path.join(ASSET_DIR, "button_normal.png")

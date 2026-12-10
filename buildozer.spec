@@ -11,6 +11,8 @@ orientation = portrait
 fullscreen = 0
 android.permissions = INTERNET,ACCESS_NETWORK_STATE
 android.api = 33
+android.build_tools_version = 33.0.2
+android.ndk = 25c
 android.minapi = 21
 android.archs = arm64-v8a
 android.accept_sdk_license = True
@@ -19,5 +21,3 @@ p4a.bootstrap = sdl2
 [buildozer]
 log_level = 2
 warn_on_root = 1
-android.build_tools_version = 33.0.2
-android.ndk = 25c
